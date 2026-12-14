@@ -31,7 +31,7 @@ Since the script sets up a fullscreen GTK window, it requires an active X11/Wayl
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/zedward856-spec/pi_breach.git
+   git clone https://github.com/sl01220/pi_breach.git
    cd pi_breach
    ```
 
